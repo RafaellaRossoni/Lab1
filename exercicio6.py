@@ -1,0 +1,8 @@
+a = int(input("Digite o valor de a: "))
+b = int(input("Digite o valor de b: "))
+c = int(input("Digite o valor de c: "))
+d = int(input("Digite o valor de d: "))
+e = int(input("Digite o valor de e: "))
+print("área do triângulo:",( b * c )/2)
+print("perímetro do retangulo:", a + b + c + d)
+print("raio do círculo:" , (3.14*e*e))

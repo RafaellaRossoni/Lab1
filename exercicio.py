@@ -1,0 +1,7 @@
+a = int(input("Digite o valor de a: "))
+b = int(input("Digite o valor de b: "))
+c = int(input("Digite o valor de c: "))
+d = int(input("Digite o valor de d: "))
+e = int(input("Digite o valor de e: "))
+print("soma dos numeros:", a + b + c + d + e)
+print("o produto dos numeros:", a * b * c * d * e)

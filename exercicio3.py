@@ -1,0 +1,5 @@
+nome = input("Digite seu nome: ")
+print(nome)
+altura = float(input("Digite sua altura: "))    
+print(altura)
+print("obrigada")

@@ -1,0 +1,5 @@
+trabalho = float(input(" digite a nota do trabalho: "))
+prova = float(input(" digite a nota da prova: "))
+teste = float(input(" digite a nota do teste: "))
+notafinal = (trabalho*0.1) + (prova*0.6) + (teste*0.3)
+print("A nota final é:", notafinal) 
